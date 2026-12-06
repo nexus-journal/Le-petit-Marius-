@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "description": "Registre central des photographies du Petit Marius. Remplacer les fichiers image sans modifier le site.",
+  "slots": {
+    "hero": {
+      "src": "images/hero.jpg",
+      "alt": "Photographie principale du petit Marius à Fayence",
+      "title": "La première impression",
+      "placeholder": "Ajouter la photographie principale du mas"
+    },
+    "exterieur": {
+      "src": "images/exterieur.jpg",
+      "alt": "Extérieur du petit Marius à Fayence",
+      "title": "Les dehors",
+      "placeholder": "Ajouter une photographie de l’extérieur"
+    },
+    "interieur": {
+      "src": "images/interieur.jpg",
+      "alt": "Intérieur du studio Le petit Marius",
+      "title": "L’intérieur",
+      "placeholder": "Ajouter une photographie de l’intérieur"
+    },
+    "cuisine": {
+      "src": "images/cuisine.jpg",
+      "alt": "Cuisine du petit Marius",
+      "title": "La cuisine",
+      "placeholder": "Ajouter une photographie de la cuisine"
+    },
+    "espace-nuit": {
+      "src": "images/espace-nuit.jpg",
+      "alt": "Espace nuit du petit Marius avec lit queen size",
+      "title": "L’espace nuit",
+      "placeholder": "Ajouter une photographie de l’espace nuit"
+    },
+    "salle-de-bain": {
+      "src": "images/salle-de-bain.jpg",
+      "alt": "Salle de bain du petit Marius",
+      "title": "La salle de bain",
+      "placeholder": "Ajouter une photographie de la salle de bain"
+    },
+    "galerie-01": {
+      "src": "images/galerie-01.jpg",
+      "alt": "Photographie du petit Marius — vue 1",
+      "title": "Vue du mas",
+      "placeholder": "Ajouter une première photographie à la galerie"
+    },
+    "galerie-02": {
+      "src": "images/galerie-02.jpg",
+      "alt": "Photographie du petit Marius — vue 2",
+      "title": "Un détail du séjour",
+      "placeholder": "Ajouter une deuxième photographie à la galerie"
+    },
+    "galerie-03": {
+      "src": "images/galerie-03.jpg",
+      "alt": "Photographie du petit Marius — vue 3",
+      "title": "Un espace à découvrir",
+      "placeholder": "Ajouter une troisième photographie à la galerie"
+    },
+    "galerie-04": {
+      "src": "images/galerie-04.jpg",
+      "alt": "Photographie du petit Marius — vue 4",
+      "title": "L’atmosphère du lieu",
+      "placeholder": "Ajouter une quatrième photographie à la galerie"
+    }
+  },
+  "gallery": ["galerie-01", "galerie-02", "galerie-03", "galerie-04"]
+}

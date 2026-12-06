@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Remplacer le domaine fictif par l'URL publique définitive avant publication.
+Sitemap: https://www.votre-domaine.fr/sitemap.xml
