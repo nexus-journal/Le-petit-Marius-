@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Remplacer www.votre-domaine.fr par le domaine final avant publication. -->
   <url>
-    <loc>https://www.votre-domaine.fr/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://nexus-journal.github.io/Le-petit-Marius-/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
