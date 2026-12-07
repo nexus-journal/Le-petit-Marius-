@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "description": "Registre des trois photographies réelles fournies pour Le petit Marius. Remplacer les fichiers dans images/ pour actualiser les visuels.",
+  "description": "Photos du logement à la racine du site. Remplacer les fichiers hero.jpg, exterieur.jpg et interieur.jpg pour changer les visuels.",
   "slots": {
     "hero": {
-      "src": "images/hero.jpg",
+      "src": "hero.jpg",
       "alt": "Terrasse ombragée du petit Marius avec vue sur le jardin arboré et les collines",
       "title": "La vue depuis la terrasse",
       "placeholder": "Vue du jardin et des collines"
     },
     "exterieur": {
-      "src": "images/exterieur.jpg",
+      "src": "exterieur.jpg",
       "alt": "Petit mas indépendant en pierre, volets bleus et jardin arboré",
       "title": "Le mas en pierre",
       "placeholder": "Extérieur du logement"
     },
     "interieur": {
-      "src": "images/interieur.jpg",
+      "src": "interieur.jpg",
       "alt": "Intérieur du studio avec cuisine, coin repas, canapé et lit",
       "title": "L’espace de vie",
       "placeholder": "Intérieur du studio"

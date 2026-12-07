@@ -1,6 +1,6 @@
 # Ajouter ou remplacer les photos — Le petit Marius
 
-Les trois premières photos fournies sont déjà intégrées au site. Les visuels sont rangés dans `images/` et le registre `images/manifest.json` centralise leurs emplacements.
+Les trois premières photos fournies sont déjà intégrées au site. Les visuels sont rangés à la racine du dépôt et le registre `images/manifest.json` centralise leurs emplacements.
 
 ## Les photos déjà intégrées
 
@@ -12,7 +12,7 @@ Les trois premières photos fournies sont déjà intégrées au site. Les visuel
 
 ## Remplacer une photo plus tard
 
-Pour changer l’une de ces images, il suffit d’envoyer une nouvelle photo dans `images/` avec exactement le même nom, en remplaçant l’ancien fichier. Il n’est pas nécessaire de modifier le HTML, le CSS ou le JavaScript.
+Pour changer l’une de ces images, il suffit d’envoyer une nouvelle photo à la racine du dépôt avec exactement le même nom, en remplaçant l’ancien fichier. Il n’est pas nécessaire de modifier le HTML, le CSS ou le JavaScript.
 
 Après l’envoi, actualiser la page. Si l’ancienne image reste visible, essayer un rechargement forcé ou patienter le temps que le cache du navigateur se renouvelle.
 

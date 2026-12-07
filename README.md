@@ -7,7 +7,7 @@ Site statique éditorial pour présenter la petite maison indépendante Le petit
 - `index.html` : contenu, sections, SEO et données structurées limitées aux informations publiées.
 - `styles.css` : design responsive, galerie, carte et interactions visuelles.
 - `script.js` : menu mobile, galerie photo, carte interactive, filtres, sélections locales et suggestions d’escapades.
-- `images/` : les trois vraies photos fournies, optimisées pour le web, ainsi que `manifest.json`.
+- Les trois vraies photos (`hero.jpg`, `exterieur.jpg`, `interieur.jpg`) et `manifest.json` sont à la racine du site.
 - `sitemap.xml` et `robots.txt` : configurés pour le déploiement GitHub Pages.
 
 ## Photos intégrées

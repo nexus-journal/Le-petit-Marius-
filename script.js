@@ -2,7 +2,7 @@
   'use strict';
 
   const AIRBNB_URL = 'https://www.airbnb.fr/rooms/1191285205798971214';
-  const MANIFEST_URL = 'images/manifest.json';
+  const MANIFEST_URL = 'manifest.json';
   const MAP_LIBRARY_URL = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
   const FAVORITES_KEY = 'petitMariusFavoritesV1';
 
